@@ -1,3 +1,5 @@
+> **Moved.** This artifact is now maintained in [`Matthew-Eucaristo/math-problems`](https://github.com/Matthew-Eucaristo/math-problems/tree/main/problems/inherent-two-rooted-leaf-deletion-disproof). This repository is retained as a read-only historical snapshot; corrections, verification updates, issues, and pull requests should use the consolidated repository.
+
 # Disproof of the Leaf-Root Edge Deletion Conjecture for Non-Induced Inherent Graphs
 
 This repository disproves the second conjecture in Section 5 of Vladimir Gurvich, Matjaž Krnc, Martin Milanič, and Mikhail Vyalyi, *Non-induced inherent graphs* ([arXiv:2611.06636](https://arxiv.org/abs/2611.06636)).
